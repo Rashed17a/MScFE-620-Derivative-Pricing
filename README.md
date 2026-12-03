@@ -8,7 +8,7 @@
 
 ## 📘 Course Overview
 
-This repository contains all Group Work Projects (GWPs) for the **MScFE 620: Derivative Pricing** course at WorldQuant University. The course covers the theory and computational methods for pricing financial derivatives, including binomial tree models, the Black-Scholes framework, Monte Carlo simulation, and stochastic volatility models.
+This repository contains all Group Work Projects (GWPs) for the **MScFE 620: Derivative Pricing** course at WorldQuant University. The course covers the theory and computational methods for pricing financial derivatives: binomial and trinomial trees, the Black-Scholes framework, Monte Carlo simulation, and stochastic-volatility and jump models.
 
 ---
 
@@ -20,17 +20,20 @@ MScFE-620-Derivative-Pricing/
 ├── Project_1/
 │   ├── DP_GWP1.ipynb
 │   ├── MScFE620_Derivative_Pricing_GWP1_Report.pdf
-│   └── MScFE_620_Derivative_Pricing_Set_A_GWP1.pdf
+│   ├── MScFE_620_Derivative_Pricing_GWP1_Assignment.pdf
+│   └── README.md
 │
 ├── Project_2/
 │   ├── DP_GWP2.ipynb
 │   ├── MScFE620_Derivative_Pricing_GWP2_Report.pdf
-│   └── MScFE_620_Derivative_Pricing_Set_A_GWP2.pdf
+│   ├── MScFE_620_Derivative_Pricing_GWP2_Assignment.pdf
+│   └── README.md
 │
 ├── Project_3/
 │   ├── DP_GWP3.ipynb
 │   ├── MScFE620_Derivative_Pricing_GWP3_Report.pdf
-│   └── MScFE_620_Derivative_Pricing_Set_A_GWP3.pdf
+│   ├── MScFE_620_Derivative_Pricing_GWP3_Assignment.pdf
+│   └── README.md
 │
 └── README.md
 ```
@@ -39,49 +42,47 @@ MScFE-620-Derivative-Pricing/
 
 ## 📂 Projects
 
-### [Project 1 — Binomial Tree Option Pricing](./Project_1/)
+### [Project 1 — Binomial & Trinomial Tree Option Pricing](./Project_1/)
 
-**Topic:** Binomial tree models for pricing European and American options.
+**Topic:** Validating vanilla option prices and sensitivities with tree models.
 
 **Key Topics:**
-- Binomial tree construction (up/down factors, risk-neutral probabilities)
-- European Call and Put option pricing via backward induction
-- American option pricing with early exercise
-- Delta hedging and multi-step binomial models
+- Put-call parity checks
+- European and American options with binomial and trinomial trees
+- Early exercise and American vs. European prices
+- Delta, gamma and vega from trees
 
 ---
 
-### [Project 2 — Black-Scholes Option Pricing & Greeks](./Project_2/)
+### [Project 2 — Black-Scholes & Monte Carlo Pricing](./Project_2/)
 
-**Topic:** Analytical Black-Scholes framework and Monte Carlo simulation for European options.
+**Topic:** Repricing the GWP1 options with closed-form and simulation methods.
 
 **Key Topics:**
-- Black-Scholes formula for European Call and Put options
-- Option Greeks: Delta, Gamma, Vega, Theta, Rho
-- Monte Carlo simulation with Geometric Brownian Motion
-- Delta and Gamma hedging strategies
+- Black-Scholes closed-form prices
+- Monte Carlo pricing under geometric Brownian motion
+- Greeks and volatility shocks
+- Hedging and comparison with tree prices
 
 ---
 
-### [Project 3 — Heston Model & Stochastic Volatility](./Project_3/)
+### [Project 3 — Heston & Merton Models](./Project_3/)
 
-**Topic:** Heston stochastic volatility model for option pricing.
+**Topic:** Pricing the same options under stochastic volatility and jumps.
 
 **Key Topics:**
-- Heston model (CIR variance process)
-- Monte Carlo simulation of Heston paths
-- Cholesky decomposition for correlated Brownian motions
-- Heston Call and Put option pricing
-- Delta and Gamma under stochastic volatility
+- Heston stochastic-volatility model
+- Merton jump-diffusion model
+- Monte Carlo simulation with correlated shocks
+- Impact of stochastic volatility and jumps on prices and Greeks
 
 ---
 
 ## 🛠️ Technologies Used
 
-- **Python** (NumPy, SciPy, Matplotlib)
-- **Google Colab** — Interactive notebooks for all computations
-- **Monte Carlo Simulation** — Stochastic path generation
-- **Financial Mathematics** — Derivative pricing theory
+- **Python** (NumPy, pandas, SciPy, Matplotlib)
+- **Monte Carlo simulation** — stochastic path generation
+- **Jupyter / Google Colab** — interactive notebooks
 
 ---
 
